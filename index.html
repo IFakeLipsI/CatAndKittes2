@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #fff5f5 0%, #fed7e2 100%); padding: 40px; text-align: center; position: relative; overflow: hidden;">
+
+    <!-- Синие бабочки по бокам (нарисованные символами) -->
+    <div style="position: absolute; top: 10%; left: 5%; font-size: 50px; color: #00bfff; transform: rotate(-20deg); opacity: 0.7;">🦋</div>
+    <div style="position: absolute; bottom: 20%; left: 8%; font-size: 40px; color: #1e90ff; transform: rotate(15deg); opacity: 0.6;">🦋</div>
+    <div style="position: absolute; top: 15%; right: 5%; font-size: 55px; color: #00bfff; transform: rotate(25deg); opacity: 0.7;">🦋</div>
+    <div style="position: absolute; bottom: 15%; right: 10%; font-size: 45px; color: #1e90ff; transform: rotate(-10deg); opacity: 0.6;">🦋</div>
+
+    <!-- Заголовок стал больше и красивее -->
+    <h1 style="color: #d53f8c; font-size: 60px; margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.1);">Милана + Серёжа = ❤️</h1>
+    <p style="color: #702459; font-size: 28px; margin-bottom: 30px; font-weight: 500;">Посмотри, это же вылитые мы!</p>
+
+    <!-- Видео (правильная ссылка для вставки) -->
+    <div style="width: 100%; max-width: 360px; border-radius: 30px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.15); border: 8px solid white;">
+        <iframe width="360" height="640" src="https://youtube.com" title="Kittens" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+
+    <div style="margin-top: 40px;">
+        <!-- Кнопка теперь ведет на то же видео -->
+        <a href="https://www.youtube.com/shorts/qcwN20fBFQo" target="_blank" style="text-decoration: none;">
+            <button class="pulse-button" style="background-color: #ed64a6; color: white; border: none; padding: 25px 60px; font-size: 26px; border-radius: 60px; cursor: pointer; font-weight: bold; box-shadow: 0 10px 20px rgba(237, 100, 166, 0.4); transition: 0.3s;">
+                Нажми, если любишь меня! 🐾
+            </button>
+        </a>
+    </div>
+
+    <style>
+        .pulse-button:hover {
+            transform: scale(1.15);
+            background-color: #d53f8c !important;
+            box-shadow: 0 15px 30px rgba(213, 63, 140, 0.5);
+        }
+        .pulse-button {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1); }
+        }
+    </style>
+
+</div>
+</body>
+</html>
